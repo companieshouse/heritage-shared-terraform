@@ -142,7 +142,7 @@ parameter_group_settings = {
       name         = "compatible"
       value        = "19.0.0"
       apply_method = "pending-reboot"
-    },      
+    },
     {
       name  = "db_file_multiblock_read_count"
       value = "64"
@@ -455,7 +455,9 @@ rds_ingress_groups = {
     "ewf-frontend-tuxedo*",
     "xml-frontend-tuxedo*",
     "sgr-chips-oltp-db*",
-    "sgr-chips-rep-db*"
+    "sgr-chips-rep-db*",
+    "staging-chips-db",
+    "staging-chips-db-dataguard"
   ],
   chd = [
     "sgr-ewf-fe-asg*",
@@ -466,6 +468,8 @@ rds_ingress_groups = {
     "sgr-chips-oltp-db*",
     "sgr-chips-rep-db*",
     "sgr-admin-sites-asg*"
+    "staging-chips-db",
+    "staging-chips-db-dataguard"
   ],
   cics = []
 }
