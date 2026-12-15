@@ -467,7 +467,7 @@ rds_ingress_groups = {
     "sgr-chd-fe-asg*",
     "sgr-chips-oltp-db*",
     "sgr-chips-rep-db*",
-    "sgr-admin-sites-asg*"
+    "sgr-admin-sites-asg*",
     "staging-chips-db",
     "staging-chips-db-dataguard"
   ],
