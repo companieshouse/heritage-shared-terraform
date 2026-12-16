@@ -445,7 +445,9 @@ rds_ingress_groups = {
     "sgr-ewf-fe-asg*",
     "sgr-admin-sites-asg*",
     "sgr-chips-oltp-db*",
-    "sgr-chips-rep-db*"
+    "sgr-chips-rep-db*",
+    "live-chips-db",
+    "live-chips-db-dataguard"
   ],
   chdata = [
     "sgr-xml-fe-asg*",
@@ -453,7 +455,9 @@ rds_ingress_groups = {
     "ewf-frontend-tuxedo*",
     "xml-frontend-tuxedo*",
     "sgr-chips-rep-db*",
-    "sgr-chips-oltp-db*"
+    "sgr-chips-oltp-db*",
+    "live-chips-db",
+    "live-chips-db-dataguard"
   ],
   chd = [
     "sgr-ewf-fe-asg*",
@@ -462,7 +466,9 @@ rds_ingress_groups = {
     "sgr-chd-bep-asg*",
     "sgr-chd-fe-asg*",
     "sgr-chips-oltp-db*",
-    "sgr-admin-sites-asg*"
+    "sgr-admin-sites-asg*",
+    "live-chips-db",
+    "live-chips-db-dataguard"
   ],
   cics = [
     "sgr-windows-workloads-bus-obj-1-server*"
