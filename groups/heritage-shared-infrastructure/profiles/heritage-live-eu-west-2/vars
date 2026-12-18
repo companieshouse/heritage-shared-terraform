@@ -17,9 +17,9 @@ rds_databases = {
     engine                     = "oracle-se2"
     major_engine_version       = "19"
     engine_version             = "19"
-    auto_minor_version_upgrade = false
+    auto_minor_version_upgrade = true
     license_model              = "license-included"
-    rds_maintenance_window     = "Sat:10:00-Sat:13:00"
+    rds_maintenance_window     = "sat:09:00-sat:12:00"
     rds_backup_window          = "03:00-06:00"
     rds_log_exports            = [
           "alert",
@@ -47,9 +47,9 @@ rds_databases = {
     engine                     = "oracle-se2"
     major_engine_version       = "19"
     engine_version             = "19"
-    auto_minor_version_upgrade = false
+    auto_minor_version_upgrade = true
     license_model              = "license-included"
-    rds_maintenance_window     = "Sat:10:00-Sat:13:00"
+    rds_maintenance_window     = "sat:09:00-sat:12:00"
     rds_backup_window          = "03:00-06:00"
     rds_log_exports            = [
           "alert",
@@ -77,9 +77,9 @@ rds_databases = {
     engine                     = "oracle-se2"
     major_engine_version       = "19"
     engine_version             = "19"
-    auto_minor_version_upgrade = false
+    auto_minor_version_upgrade = true
     license_model              = "license-included"
-    rds_maintenance_window     = "Sat:10:00-Sat:13:00"
+    rds_maintenance_window     = "sat:09:00-sat:12:00"
     rds_backup_window          = "03:00-06:00"
     rds_log_exports            = [
           "alert",
@@ -107,9 +107,9 @@ rds_databases = {
     engine                     = "oracle-se2"
     major_engine_version       = "19"
     engine_version             = "19"
-    auto_minor_version_upgrade = false
+    auto_minor_version_upgrade = true
     license_model              = "license-included"
-    rds_maintenance_window     = "Sat:10:00-Sat:13:00"
+    rds_maintenance_window     = "sat:09:00-sat:12:00"
     rds_backup_window          = "03:00-06:00"
     rds_log_exports            = [
           "alert",

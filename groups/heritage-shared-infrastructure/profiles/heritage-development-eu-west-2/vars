@@ -20,7 +20,7 @@ rds_databases = {
     engine_version             = "19"
     auto_minor_version_upgrade = true
     license_model              = "license-included"
-    rds_maintenance_window     = "sun:12:00-sun:15:00"
+    rds_maintenance_window     = "thu:18:00-thu:21:00"
     rds_backup_window          = "03:00-06:00"
     rds_log_exports            = [
           "alert",
@@ -53,7 +53,7 @@ rds_databases = {
     engine_version             = "19"
     auto_minor_version_upgrade = true
     license_model              = "license-included"
-    rds_maintenance_window     = "Thu:00:00-Thu:03:00"
+    rds_maintenance_window     = "thu:18:00-thu:21:00"
     rds_backup_window          = "03:00-06:00"
     rds_log_exports            = [
           "alert",
@@ -86,7 +86,7 @@ rds_databases = {
     engine_version             = "19"
     auto_minor_version_upgrade = true
     license_model              = "license-included"
-    rds_maintenance_window     = "sun:12:00-sun:15:00"
+    rds_maintenance_window     = "thu:18:00-thu:21:00"
     rds_backup_window          = "03:00-06:00"
     rds_log_exports            = [
           "alert",
@@ -119,7 +119,7 @@ rds_databases = {
     engine_version             = "19"
     auto_minor_version_upgrade = true
     license_model              = "license-included"
-    rds_maintenance_window     = "Thu:00:00-Thu:03:00"
+    rds_maintenance_window     = "thu:18:00-thu:21:00"
     rds_backup_window          = "03:00-06:00"
     rds_log_exports            = [
           "alert",
@@ -152,7 +152,7 @@ parameter_group_settings = {
       name         = "compatible"
       value        = "19.0.0"
       apply_method = "pending-reboot"
-    },      
+    },
     {
       name  = "db_file_multiblock_read_count"
       value = "64"
