@@ -2,6 +2,9 @@
 # Locals
 # ------------------------------------------------------------------------
 locals {
+
+  account_ids = data.vault_generic_secret.account_ids.data
+
   rds_data = {
     bcd    = data.vault_generic_secret.bcd_rds.data
     chdata = data.vault_generic_secret.chdata_rds.data
@@ -80,6 +83,18 @@ locals {
     }
   ]...)
 
+  cdp_subnet_lookups = lookup(jsondecode(data.vault_generic_secret.bcd_rds.data_json), "cdp_subnet_lookups", {})
+  cdp_subnet_lookup_results = merge(
+    { for result in module.cdp_development_eu_west_2_lookups : result.account_id => result.subnet_cidrs },
+    { for result in module.cdp_staging_eu_west_2_lookups : result.account_id => result.subnet_cidrs },
+    { for result in module.cdp_live_eu_west_2_lookups : result.account_id => result.subnet_cidrs }
+  )
+  cdp_security_group_rule_data = coalesce(merge([
+    for account_id, cidrs in local.cdp_subnet_lookup_results : {
+      for subnet_name, cidr_range in cidrs : cidr_range => "CDP ingress access from the ${subnet_name} subnet in ${account_id}"
+    }
+  ]...), {})
+  
   default_tags = {
     Terraform   = "true"
     Region      = var.aws_region
