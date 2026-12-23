@@ -27,9 +27,7 @@ Hosts the following RDS instances as these are shared across multiple services.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_cdp_development_eu_west_2_lookups"></a> [cdp\_development\_eu\_west\_2\_lookups](#module\_cdp\_development\_eu\_west\_2\_lookups) | git@github.com:companieshouse/terraform-modules//aws/subnet-lookup | tags/1.0.464 |
-| <a name="module_cdp_live_eu_west_2_lookups"></a> [cdp\_live\_eu\_west\_2\_lookups](#module\_cdp\_live\_eu\_west\_2\_lookups) | git@github.com:companieshouse/terraform-modules//aws/subnet-lookup | tags/1.0.464 |
-| <a name="module_cdp_staging_eu_west_2_lookups"></a> [cdp\_staging\_eu\_west\_2\_lookups](#module\_cdp\_staging\_eu\_west\_2\_lookups) | git@github.com:companieshouse/terraform-modules//aws/subnet-lookup | tags/1.0.464 |
+| <a name="module_cdp_subnet_lookup"></a> [cdp\_subnet\_lookup](#module\_cdp\_subnet\_lookup) | git@github.com:companieshouse/terraform-modules//aws/subnet-lookup | tags/1.0.464 |
 | <a name="module_rds"></a> [rds](#module\_rds) | terraform-aws-modules/rds/aws | 6.13.1 |
 | <a name="module_rds_app_security_group"></a> [rds\_app\_security\_group](#module\_rds\_app\_security\_group) | terraform-aws-modules/security-group/aws | 5.3.1 |
 | <a name="module_rds_cloudwatch_alarms"></a> [rds\_cloudwatch\_alarms](#module\_rds\_cloudwatch\_alarms) | git@github.com:companieshouse/terraform-modules//aws/oracledb_cloudwatch_alarms | tags/1.0.236 |
