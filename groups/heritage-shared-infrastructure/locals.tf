@@ -83,14 +83,10 @@ locals {
     }
   ]...)
 
-
   cdp_subnet_lookups = lookup(jsondecode(data.vault_generic_secret.bcd_rds.data_json), "cdp_subnet_lookups", {})
-  cdp_subnet_lookup_results = {
-    for result in module.cdp_subnet_lookup : result.account_id => result.subnet_cidrs
-  }
   cdp_security_group_rule_data = coalesce(merge([
-    for account_id, cidrs in local.cdp_subnet_lookup_results : {
-      for subnet_name, cidr_range in cidrs : cidr_range => "CDP ingress access from the ${subnet_name} subnet in ${account_id}"
+    for result in module.cdp_subnet_lookup : {
+      for subnet_name, cidr_range in result.subnet_cidrs : cidr_range => "CDP ingress access from the ${subnet_name} subnet in ${result.account_id}"
     }
   ]...), {})
 
