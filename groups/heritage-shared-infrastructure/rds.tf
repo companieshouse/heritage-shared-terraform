@@ -94,6 +94,18 @@ resource "aws_security_group_rule" "dba_dev_ingress" {
   security_group_id = each.value.sg_id
 }
 
+resource "aws_security_group_rule" "bcd_cdp_ingress" {
+  for_each = local.cdp_security_group_rule_data
+
+  description       = each.value
+  type              = "ingress"
+  from_port         = 1521
+  to_port           = 1521
+  protocol          = "tcp"
+  cidr_blocks       = [each.key]
+  security_group_id = module.rds_security_group["bcd"].security_group_id
+}
+
 # ------------------------------------------------------------------------------
 # RDS Instance
 # ------------------------------------------------------------------------------
